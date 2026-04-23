@@ -1,0 +1,16 @@
+[project]
+name = "voice-agent"
+version = "0.1.0"
+description = "AI-powered inbound voice agent"
+requires-python = ">=3.13"
+dependencies = [
+    "fastapi",
+    "uvicorn",
+    "websockets",
+    "twilio",
+    "deepgram-sdk",
+    "openai",
+    "python-dotenv",
+    "httpx",
+    "gtts>=2.5.4",
+]
